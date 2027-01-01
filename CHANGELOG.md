@@ -1,6 +1,7 @@
 # Change Log
 
-1.0.11 in progress
+1.0.11 -- 2027-01-01
+* Change group to `org.corfield` (from `com.github.seancorfield`), matching the namespace structure.
 * Update dev/test deps.
 
 1.0.10 -- 2026-10-29

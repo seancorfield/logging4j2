@@ -6,7 +6,7 @@
             [clojure.tools.build.api :as b]
             [clojure.tools.deps.edn :as deps]))
 
-(def lib 'com.github.seancorfield/logging4j2)
+(def lib 'org.corfield/logging4j2)
 (def version (-> (deps/project-deps) :aliases :neil :project :version))
 (def snapshot
   (let [[_ m-m rel] (re-find #"(.*)\.(\d+)$" version)]
