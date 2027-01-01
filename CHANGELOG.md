@@ -1,8 +1,10 @@
 # Change Log
 
-1.0.11 -- 2027-01-01
+1.0.12 -- 2027-01-01
 * Change group to `org.corfield` (from `com.github.seancorfield`), matching the namespace structure.
 * Update dev/test deps.
+
+1.0.11 deployment failed.
 
 1.0.10 -- 2026-10-29
 * Add runtime log appender support. See https://github.com/seancorfield/logging4j2/blob/develop/README.md#appenders
